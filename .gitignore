@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.env*
+*.dcm
+*.pth
+*.pt
+*.zip
+*.csv
+!results/test.csv
+!results/validation.csv
+brain_bleed_project/
+data/
